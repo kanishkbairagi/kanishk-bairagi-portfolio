@@ -24,10 +24,10 @@ const experiences = [
     },
     {
         year: '2025',
-        company: 'Techstuff Pvt Ltd.',
-        role: 'Frontend Trainee',
-        period: 'Dec 2025 — Mar 2026 · 4 mos',
-        location: 'Indore, MP · Remote · Internship',
+        company: 'Talentrise Technokrate Pvt. Ltd.',
+        role: 'Frontend Intern',
+        period: 'Dec 2025 — Mar 2026 · 3 mos',
+        location: 'Nagpur, MH · Remote · Internship',
         description:
             'Built responsive UI components and single-page apps using React, Tailwind CSS, and REST APIs while learning Git version control and modern frontend fundamentals.',
         focusAreas: ['HTML & CSS', 'JavaScript', 'React.js', 'Tailwind CSS', 'Git & APIs'],
