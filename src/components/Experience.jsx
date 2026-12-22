@@ -25,7 +25,7 @@ const experiences = [
     {
         year: '2025',
         company: 'Talentrise Technokrate Pvt. Ltd.',
-        role: 'Frontend Intern',
+        role: 'Frontend Trainee',
         period: 'Dec 2025 — Mar 2026 · 3 mos',
         location: 'Nagpur, MH · Remote · Internship',
         description:
