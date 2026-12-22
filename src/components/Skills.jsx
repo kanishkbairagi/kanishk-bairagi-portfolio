@@ -45,8 +45,8 @@ const techStacks = {
 };
 
 const filterTabs = [
-  { id: 'frontend', label: 'Frontend' },
   { id: 'languages', label: 'Languages' },
+  { id: 'frontend', label: 'Frontend' },
   { id: 'backend', label: 'Backend' },
   { id: 'database', label: 'Databases' },
   { id: 'devops', label: 'Tools & Cloud' },
@@ -56,7 +56,7 @@ const filterTabs = [
 const SHOW_LEETCODE = false;
 
 export default function Skills() {
-  const [activeCategory, setActiveCategory] = useState('frontend');
+  const [activeCategory, setActiveCategory] = useState('languages');
   const icons = techStacks[activeCategory] || [];
 
   return (

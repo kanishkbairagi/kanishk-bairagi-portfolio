@@ -1,0 +1,187 @@
+Here is the complete, production-ready **LaTeX code** formatted according to the **Jake's Resume** standard. 
+
+You can create a new blank project on [Overleaf](https://www.overleaf.com/), paste this entire code into `main.tex`, and click **Recompile** to get a clean, single-page, ATS-compliant PDF.
+
+```latex
+%-------------------------
+% Resume in Latex
+% Author : Kanishk Bairagi
+% Based on: Jake Gutierrez's Resume Template
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{amsmath}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins to fit strictly on 1 page
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Kanishk Bairagi} \\ \vspace{2pt}
+    \small Indore, MP, India $|$ \href{mailto:kanishk.bairagi00@gmail.com}{\underline{kanishk.bairagi00@gmail.com}} $|$ 
+    \href{https://kanishk-bairagi-portfolio.vercel.app/}{\underline{Portfolio}} $|$
+    \href{https://github.com/kanishkbairagi}{\underline{GitHub}} $|$
+    \href{https://www.linkedin.com/in/kanishk-bairagi-bb20a641a/}{\underline{LinkedIn}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Lakshmi Narain College of Technology (LNCT)}{Indore, MP, India}
+      {Bachelor of Technology in Computer Science and Engineering}{2022 -- 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, Design \& Analysis of Algorithms (DAA), Operating Systems, Database Management Systems (DBMS), Computer Networks, Object-Oriented Programming.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: JavaScript (ES6+), Python, C/C++, HTML5, CSS3, SQL} \\
+     \textbf{Core CS Foundations}{: Data Structures, Graph Theory, Algorithm Analysis ($\mathcal{O}$ Complexity), OOP, State Machines} \\
+     \textbf{Frameworks \& Libraries}{: React.js, Node.js, Express.js, Vite, Tailwind CSS, Framer Motion, HTML5 Canvas API} \\
+     \textbf{Developer Tools \& Cloud}{: Git/GitHub, Vercel Edge, Chrome DevTools, REST APIs, Linux/Unix, CI/CD Pipelines}
+    }}
+ \end{itemize}
+ \vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Jawam Infotech}{Indore, MP, India}
+      {Frontend Engineering Intern}{Jun 2026 -- Sep 2026}
+      \resumeItemListStart
+        \resumeItem{Architected an enterprise Single Page Application (SPA) spanning 46 production routes, utilizing dynamic route-level code splitting (\texttt{React.lazy} and \texttt{Suspense}) to constrain initial bundle size below 140\,KB.}
+        \resumeItem{Engineered a streaming AI assistant with chunked token parsing, client session caching, and input sanitization to eliminate client-side Cross-Site Scripting (XSS) vulnerabilities.}
+        \resumeItem{Automated media transcoding pipeline to WebP/AVIF formats, reducing media payloads by 72\% (45\,MB $\rightarrow$ 8.2\,MB) and achieving a \textbf{96+ Google Lighthouse Performance score} (FCP: 1.05s, CLS: 0.00).}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Key Technical Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Algorithmic State Engine \& Invariant Visualizer} $|$ \emph{React, Algorithms, Graph Theory, Canvas}}{
+          \href{https://data-structure-visualizerr.vercel.app}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/data-structure-visualizerr}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Constructed an interactive execution engine to simulate abstract data structures and dynamic invariants; evaluated by \textbf{151+ international students across 9 countries} (India, US, UK, EU) with 79\% mobile engagement.}
+            \resumeItem{Implemented dynamic self-balancing AVL trees enforcing height bounds $h \le 1.44 \log_2(N+2)$ across all 4 rotation cases (LL, RR, LR, RL) with real-time balance factor tracking.}
+            \resumeItem{Simulated Dijkstra's Shortest Path Tree (SPT) on weighted digraphs with priority queue edge relaxation $d[v] = \min(d[v], d[u] + w(u,v))$ and demonstrated amortized $\mathcal{O}(1)$ dynamic array buffer doubling.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Topological Knowledge Graph \& Information Retrieval Engine} $|$ \emph{React, BM25, Trie, Canvas}}{
+          \href{https://notation-app-six.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/notation-app.git}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Engineered an n-body physics graph simulator on HTML5 Canvas modeling Coulomb repulsion and Hooke spring attraction at 60 FPS, adopted by \textbf{70+ verified students across 7 countries}.}
+            \resumeItem{Implemented an in-memory Okapi BM25 statistical ranking engine ($k_1=1.2, b=0.75$) coupled with an inverted index and prefix Trie to achieve sub-2ms query search.}
+            \resumeItem{Integrated bidirectional Abstract Syntax Tree (AST) markdown link parsing with Breadth-First Search (BFS) shortest path traversal in $\mathcal{O}(|V| + |E|)$ time.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Temporal Consistency \& Habit Graph} $|$ \emph{React, Time-Series Data, Local Storage}}{
+          \href{https://github.com/kanishkbairagi}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Designed an interactive temporal contribution heatmap visualizing annual behavioral consistency metrics across multi-tiered frequency states.}
+            \resumeItem{Optimized SVG rendering pipeline and utilized browser storage serialization for offline data persistence with 0.00 Cumulative Layout Shift.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------HONORS & ACHIEVEMENTS-----------
+\section{Honors \& Leadership}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Global Telemetry Validation}{: Projects adopted by 220+ international students across 9 countries with verified telemetry.} \\
+     \textbf{Academic Standing}{: Maintained top academic consistency in core Computer Science and Engineering coursework.}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
+```
+
+---
+
+### How to Use on Overleaf
+
+1. Go to [Overleaf](https://www.overleaf.com/) and create a free account if you haven't already.
+2. Click **New Project** $\rightarrow$ **Blank Project** (name it e.g., `Kanishk_Bairagi_Resume`).
+3. Replace everything inside `main.tex` with the code above.
+4. Click the green **Recompile** button.
+5. In the Education section, update your GPA and expected graduation year if needed.

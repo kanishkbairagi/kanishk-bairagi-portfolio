@@ -1,0 +1,183 @@
+%-------------------------
+% Resume in Latex - Kanishk Bairagi
+% Format: Jake Gutierrez's Clean Standard Template (ATS Compliant)
+% Perfectly Proportioned: Strictly 1 Page (Airtight 10/10)
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{amsmath}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Balanced margins for natural full-page utilization
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-3pt}]
+
+% Clean commands without internal colliding negative vspace
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1.5pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1.5pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-3pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, label=\textbullet, itemsep=1.5pt, parsep=0pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Kanishk Bairagi} \\ \vspace{2pt}
+    \small \href{mailto:kanishk.bairagi00@gmail.com}{\underline{kanishk.bairagi00@gmail.com}} $|$ 
+    \href{https://kanishk-bairagi-portfolio.vercel.app/}{\underline{Portfolio}} $|$
+    \href{https://github.com/kanishkbairagi}{\underline{GitHub}} $|$
+    \href{https://www.linkedin.com/in/kanishk-bairagi-bb20a641a/}{\underline{LinkedIn}} $|$
+    \href{tel:+919294769479}{+91 9294769479}
+\end{center}
+\vspace{-6pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Lakshmi Narain College of Technology (LNCT)}{Indore, MP, India}
+      {Bachelor of Technology in Computer Science and Engineering}{2021 -- 2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms, Analysis and Design of Algorithms (ADA), Operating Systems, Database Management Systems (DBMS), Computer Networks, Object-Oriented Programming (OOP).}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Jawam Infotech}{Indore, MP, India (On-site)}
+      {Software Developer (Full-time)}{Oct 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Promoted from Intern to Software Developer; built modular React components, added API response caching, and optimized client state lifecycles, sustaining 95+ Core Web Vitals.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Jawam Infotech}{Indore, MP, India (On-site)}
+      {Frontend Developer Intern}{Jun 2026 -- Sep 2026}
+      \resumeItemListStart
+        \resumeItem{Built a 46-route React SPA with route-level code splitting (\texttt{React.lazy}/\texttt{Suspense}), keeping initial bundle size under 140\,KB; developed a streaming AI chat widget with chunked token parsing and session caching.}
+        \resumeItem{Automated media conversion to modern WebP/AVIF, cutting media payloads by 72\% (45\,MB $\rightarrow$ 8.2\,MB) and scoring \textbf{96+ on Google Lighthouse} (FCP: 1.05s, CLS: 0.00).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Talentrise Technokrate Pvt. Ltd.}{Remote, India}
+      {Frontend Trainee}{Dec 2025 -- Mar 2026}
+      \resumeItemListStart
+        \resumeItem{Built modular UI components and responsive views using React.js and Tailwind CSS; integrated RESTful API endpoints and followed collaborative Git version control workflows.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Key Technical Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Algorithmic State Engine \& Invariant Visualizer} $|$ \emph{React, Algorithms, Graph Theory, Canvas}}{
+          \href{https://data-structure-visualizerr.vercel.app}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/data-structure-visualizerr}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Built an interactive algorithm execution tool tracking runtime invariants; used by \textbf{166+ verified students across 9 countries} with 250+ algorithmic runs and 79\% mobile engagement.}
+            \resumeItem{Implemented dynamic self-balancing AVL trees enforcing $h \le 1.44 \log_2(N+2)$ across all 4 rotation cases (LL, RR, LR, RL), Dijkstra Priority Queue relaxation, Trie $\mathcal{O}(L)$ prefix traversal, and dynamic array buffer doubling ($C \to 2C$).}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Notation: Topological Knowledge Graph \& IR Engine} $|$ \emph{React, BM25, Trie, Canvas API}}{
+          \href{https://notation-app-six.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/notation-app}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Developed an in-memory Okapi BM25 search core ($k_1=1.2, b=0.75$) with inverted index postings and prefix Trie autocomplete for sub-1.2ms search; used by \textbf{115+ global users across 8 countries} (165+ explorations).}
+            \resumeItem{Built an HTML5 Canvas Euler physics simulation (Coulomb repulsion \& Hooke attraction at 60 FPS) with $\mathcal{O}(|V| + |E|)$ BFS shortest-path routing and AST Markdown link parsing.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Visual Habit Graph (VHG): Full-Stack DAG Engine} $|$ \emph{MongoDB, Express, React, Node, D3.js}}{
+          \href{https://visual-habit-graph.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/visual-habit-graph}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Built a full-stack MERN application modeling habit dependencies as Directed Acyclic Graphs (DAG), featuring Express REST APIs, MongoDB adjacency list storage, and an interactive D3.js SVG canvas.}
+            \resumeItem{Prevented circular dependencies with 3-Color DFS cycle detection in $\mathcal{O}(|V| + |E|)$ time, and computed execution layers and bottlenecks using Kahn's topological sort and Critical Path Method (CPM) dynamic programming.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Affective Vault: Emotion Telemetry Platform} $|$ \emph{TypeScript, Express, PostgreSQL, Redis, Docker}}{
+          \href{https://emoji-based-mood-diary-with-color-a.vercel.app/}{\underline{Live Demo}} $|$ \href{https://github.com/kanishkbairagi/emoji-based-mood-diary-with-color-adaptive-themes}{\underline{Source}}
+          }
+          \resumeItemListStart
+            \resumeItem{Developed a Zero-Knowledge client-side encryption layer using W3C Web Crypto (AES-256-GCM) with PBKDF2-SHA256 key derivation (100k rounds, 128-bit salt), preventing plaintext data exposure.}
+            \resumeItem{Implemented continuous affective tracking ($x,y \in [-1.0, 1.0]$) via Russell's 2D Circumplex on an Express backend with pooled PostgreSQL (\texttt{pg-pool}) and distributed Redis sliding-window rate limiting.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: TypeScript, JavaScript (ES6+), Python, C/C++, HTML5, CSS3, SQL} \\
+     \textbf{Frontend}{: React.js, Vite, Tailwind CSS, Framer Motion, Redux} \\
+     \textbf{Backend}{: Node.js, Express.js, RESTful APIs} \\
+     \textbf{Databases}{: MongoDB, PostgreSQL, SQL, Redis} \\
+     \textbf{Developer Tools \& Cloud}{: Git, GitHub, Docker Compose, Vercel Edge, Chrome DevTools, CI/CD Pipelines}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
