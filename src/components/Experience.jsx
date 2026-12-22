@@ -19,7 +19,7 @@ const experiences = [
         period: 'Jun 2026 — Sep 2026 · 3 mos',
         location: 'Indore, MP · On-site',
         description:
-            'Engineered the company\'s 46-route React SPA, reducing the initial JavaScript bundle to <140KB using route-based dynamic imports. Built an asynchronous streaming AI chat widget with client-side session caching and token sanitization. Transcoded video and image assets to modern WebP/AVIF formats, reducing total media payload by ~72% and scoring 96+ across Core Web Vitals.',
+            'Developed the company\'s 46-route React SPA, reducing the initial JavaScript bundle to <140KB using route-based dynamic imports. Built an asynchronous streaming AI chat widget with client-side session caching and token sanitization. Transcoded video and image assets to modern WebP/AVIF formats, reducing total media payload by ~72% and scoring 96+ across Core Web Vitals.',
         focusAreas: ['React.js Architecture', 'Asynchronous AI Streaming', 'Route Code Splitting', 'Core Web Vitals (96+)', 'Session State Management', 'XSS Sanitization', 'Tailwind CSS', 'REST APIs'],
     },
     {
@@ -29,7 +29,7 @@ const experiences = [
         period: 'Dec 2025 — Mar 2026 · 3 mos',
         location: 'Nagpur, MH · Remote · Internship',
         description:
-            'Built responsive UI components and single-page apps using React, Tailwind CSS, and REST APIs while learning Git version control and modern frontend fundamentals.',
+            'Focused on building responsive user interfaces and single-page applications using React and Tailwind CSS.Gained practical experience in integrating REST APIs, working with Git, and developing reusable frontend components.',
         focusAreas: ['HTML & CSS', 'JavaScript', 'React.js', 'Tailwind CSS', 'Git & APIs'],
     },
 ];

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowUpRight, Github, Mail, Linkedin } from 'lucide-react';
 import hero from '../assets/hero.jpg';
 
-const cyclingTitles = ['Frontend Developer', 'MERN Stack Developer', 'Python Developer'];
+const cyclingTitles = ['Frontend Developer', 'MERN Stack Developer', 'Software Developer' , 'AI Engineer in the Making'];
 
 const Hero = () => {
     const [titleIndex, setTitleIndex] = useState(0);
@@ -48,7 +48,7 @@ const Hero = () => {
                         className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1.5 text-xs font-medium uppercase tracking-[0.22em] text-accent"
                     >
                         <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
-                        Available for work
+                        COMPUTER SCIENCE GRADUATE
                     </motion.div>
 
                     <motion.p
